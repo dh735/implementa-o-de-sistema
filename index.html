@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chamados de Suporte</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+<div class="container">
+<a class="navbar-brand" href="#">TechHelp</a>
+</div>
+</nav>
+
+<div class="container mt-4">
+
+<h1 class="text-center">Sistema de Chamados de Suporte</h1>
+
+<p class="text-center">
+Sistema para registro e acompanhamento de problemas técnicos.
+</p>
+
+<div class="card mt-4">
+<div class="card-header">
+Novo Chamado
+</div>
+
+<div class="card-body">
+
+<form action="processa_chamado.php" method="POST">
+
+<div class="mb-3">
+<label>Nome</label>
+<input type="text" name="nome" class="form-control">
+</div>
+
+<div class="mb-3">
+<label>Setor</label>
+<input type="text" name="setor" class="form-control">
+</div>
+
+<div class="mb-3">
+<label>Problema</label>
+<textarea name="problema" class="form-control"></textarea>
+</div>
+
+<div class="mb-3">
+<label>Prioridade</label>
+<select name="prioridade" class="form-select">
+<option>Baixa</option>
+<option>Média</option>
+<option>Alta</option>
+</select>
+</div>
+
+<button type="submit" class="btn btn-success">
+Enviar Chamado
+</button>
+
+</form>
+
+</div>
+</div>
+
+<h3 class="mt-5">Chamados Registrados</h3>
+
+<table class="table table-bordered">
+<tr>
+<th>Nome</th>
+<th>Setor</th>
+<th>Problema</th>
+<th>Prioridade</th>
+</tr>
+
+<tr>
+<td>João</td>
+<td>TI</td>
+<td>Computador travando</td>
+<td>Alta</td>
+</tr>
+
+<tr>
+<td>Maria</td>
+<td>Financeiro</td>
+<td>Erro no sistema</td>
+<td>Média</td>
+</tr>
+
+</table>
+
+</div>
+
+<footer class="bg-dark text-white text-center p-3 mt-5">
+Desenvolvido por Diogo Henrique e enzo
+</footer>
+
+</body>
+</html>
